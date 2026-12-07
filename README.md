@@ -1,4 +1,4 @@
-### Hi, I'm Ram
+### Hi, I'm Mansur
 
 Senior software engineer moving into AI engineering. I like building LLM-powered tools that do real, repetitive work - and that keep a person in charge of the decisions that matter.
 
