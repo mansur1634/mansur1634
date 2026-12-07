@@ -20,6 +20,9 @@ Senior software engineer moving into AI engineering. I like building LLM-powered
 [**llm-eval-skill**](https://github.com/mansur1634/llm-eval-skill) - a Claude Code skill and small Python library that adds regression evals to any LLM feature: golden datasets, deterministic checks, LLM-as-judge where needed, and a CI gate that fails when quality drops.
 <br><sub>Python · evals · LLM-as-judge · Anthropic SDK · GitHub Actions</sub>
 
+[**agentic-qa-swarm**](https://github.com/mansur1634/agentic-qa-swarm) - three independent QA agents explore a web app across phone, tablet and desktop emulation; bugs are confirmed by agreement or deterministic re-run and turned into Playwright regression tests. Measured on a demo app with 10 planted bugs: 8/10 found by the live agents, with every miss and false positive documented.
+<br><sub>Claude Code sub-agents · Playwright · Python · pytest · GitHub Actions</sub>
+
 **Tech I work with**
 
 Python · TypeScript · Java · Angular · Spring Boot · Flask · LLM APIs (Claude) · Claude Code
