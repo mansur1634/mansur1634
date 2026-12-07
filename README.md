@@ -9,10 +9,16 @@ Senior software engineer moving into AI engineering. I like building LLM-powered
 - **Evals** - measuring whether an AI feature actually works instead of trusting a demo
 - **Human-in-the-loop design** - guardrails, review gates and outputs that stay truthful
 
-**Featured project**
+**Featured projects**
 
 [**ShortList**](https://github.com/mansur1634/ShortList) - a local, human-in-the-loop AI job-search assistant. It pulls tens of thousands of postings from public ATS APIs, explains how each one matches your resume, tailors the resume without inventing anything, and pre-fills the application form. It never presses Submit.
 <br><sub>Python · Flask · Chrome extension (MV3) · pytest · GitHub Actions · Claude Code</sub>
+
+[**ecommerce-agent-team**](https://github.com/mansur1634/ecommerce-agent-team) - a Claude Code multi-agent team that runs an online shop: an Opus head that plans and decides, Sonnet workers that execute, a Haiku helper for small jobs, and an independent QA agent that checks the live pages. Model routing keeps cost down; owner approval gates keep control.
+<br><sub>Claude Code sub-agents · skills · brief/report protocol · Python · pytest</sub>
+
+[**llm-eval-skill**](https://github.com/mansur1634/llm-eval-skill) - a Claude Code skill and small Python library that adds regression evals to any LLM feature: golden datasets, deterministic checks, LLM-as-judge where needed, and a CI gate that fails when quality drops.
+<br><sub>Python · evals · LLM-as-judge · Anthropic SDK · GitHub Actions</sub>
 
 **Tech I work with**
 
