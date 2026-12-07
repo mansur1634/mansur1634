@@ -23,6 +23,9 @@ Senior software engineer moving into AI engineering. I like building LLM-powered
 [**agentic-qa-swarm**](https://github.com/mansur1634/agentic-qa-swarm) - three independent QA agents explore a web app across phone, tablet and desktop emulation; bugs are confirmed by agreement or deterministic re-run and turned into Playwright regression tests. Measured on a demo app with 10 planted bugs: 8/10 found by the live agents, with every miss and false positive documented.
 <br><sub>Claude Code sub-agents · Playwright · Python · pytest · GitHub Actions</sub>
 
+[**playwright-test-skill**](https://github.com/mansur1634/playwright-test-skill) - a Claude Code skill that writes a Playwright end-to-end suite for any web UI. It maps the running app from its accessibility tree, writes role-based tests, then proves them: no flakes over 3 repeats, and a planted bug must turn the suite red (3 of 19 demo tests catch it). Screenshots, video, traces and highlighted actions are run-time switches.
+<br><sub>Claude Code skills · Playwright · TypeScript · axe accessibility · GitHub Actions</sub>
+
 [**docs-rag-mcp**](https://github.com/mansur1634/docs-rag-mcp) - local RAG over a docs folder, exposed to Claude Code as an MCP server. Compares BM25, embeddings, hybrid fusion and reranking on 50 blind questions: hybrid + rerank lifts hit@5 from 0.80 to 0.94, and answers stay grounded (no unsupported claims; 10/10 refusals on out-of-scope questions). Adds incremental re-indexing and three measured guardrail layers, misses included.
 <br><sub>RAG · MCP · fastembed · BM25 · reranking · evals · Python</sub>
 
