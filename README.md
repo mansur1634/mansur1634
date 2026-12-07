@@ -23,6 +23,9 @@ Senior software engineer moving into AI engineering. I like building LLM-powered
 [**agentic-qa-swarm**](https://github.com/mansur1634/agentic-qa-swarm) - three independent QA agents explore a web app across phone, tablet and desktop emulation; bugs are confirmed by agreement or deterministic re-run and turned into Playwright regression tests. Measured on a demo app with 10 planted bugs: 8/10 found by the live agents, with every miss and false positive documented.
 <br><sub>Claude Code sub-agents · Playwright · Python · pytest · GitHub Actions</sub>
 
+[**docs-rag-mcp**](https://github.com/mansur1634/docs-rag-mcp) - local RAG over a docs folder, exposed to Claude Code as an MCP server. Compares BM25, embeddings, hybrid fusion and reranking on 50 blind questions: hybrid + rerank lifts hit@5 from 0.80 to 0.94, and answers stay grounded (no unsupported claims; 10/10 refusals on out-of-scope questions).
+<br><sub>RAG · MCP · fastembed · BM25 · reranking · evals · Python</sub>
+
 **Tech I work with**
 
 Python · TypeScript · Java · Angular · Spring Boot · Flask · LLM APIs (Claude) · Claude Code
